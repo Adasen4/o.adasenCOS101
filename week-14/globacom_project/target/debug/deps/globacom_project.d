@@ -1,0 +1,5 @@
+C:\Users\Admin\Documents\o.adasenCOS101\week-14\globacom_project\target\debug\deps\globacom_project.d: src\main.rs
+
+C:\Users\Admin\Documents\o.adasenCOS101\week-14\globacom_project\target\debug\deps\globacom_project.exe: src\main.rs
+
+src\main.rs:
